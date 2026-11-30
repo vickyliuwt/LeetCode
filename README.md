@@ -593,6 +593,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vickyliuwt/LeetCode/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vickyliuwt/LeetCode/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/vickyliuwt/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -638,6 +639,7 @@
 | [0945-minimum-increment-to-make-array-unique](https://github.com/vickyliuwt/LeetCode/tree/main/0945-minimum-increment-to-make-array-unique/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/vickyliuwt/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/vickyliuwt/LeetCode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
+| [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -953,6 +955,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vickyliuwt/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
