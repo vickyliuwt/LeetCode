@@ -126,6 +126,7 @@
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/vickyliuwt/LeetCode/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0311-sparse-matrix-multiplication](https://github.com/vickyliuwt/LeetCode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0312-burst-balloons](https://github.com/vickyliuwt/LeetCode/tree/main/0312-burst-balloons/) | Hard |
+| [0313-super-ugly-number](https://github.com/vickyliuwt/LeetCode/tree/main/0313-super-ugly-number/) | Medium |
 | [0321-create-maximum-number](https://github.com/vickyliuwt/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0322-coin-change](https://github.com/vickyliuwt/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/vickyliuwt/LeetCode/tree/main/0334-increasing-triplet-subsequence/) | Medium |
@@ -343,6 +344,7 @@
 | [0300-longest-increasing-subsequence](https://github.com/vickyliuwt/LeetCode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/vickyliuwt/LeetCode/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/vickyliuwt/LeetCode/tree/main/0312-burst-balloons/) | Hard |
+| [0313-super-ugly-number](https://github.com/vickyliuwt/LeetCode/tree/main/0313-super-ugly-number/) | Medium |
 | [0322-coin-change](https://github.com/vickyliuwt/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0338-counting-bits](https://github.com/vickyliuwt/LeetCode/tree/main/0338-counting-bits/) | Easy |
 | [0392-is-subsequence](https://github.com/vickyliuwt/LeetCode/tree/main/0392-is-subsequence/) | Easy |
@@ -1031,6 +1033,7 @@
 | [0292-nim-game](https://github.com/vickyliuwt/LeetCode/tree/main/0292-nim-game/) | Easy |
 | [0294-flip-game-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0294-flip-game-ii/) | Medium |
 | [0296-best-meeting-point](https://github.com/vickyliuwt/LeetCode/tree/main/0296-best-meeting-point/) | Hard |
+| [0313-super-ugly-number](https://github.com/vickyliuwt/LeetCode/tree/main/0313-super-ugly-number/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/vickyliuwt/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0441-arranging-coins](https://github.com/vickyliuwt/LeetCode/tree/main/0441-arranging-coins/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vickyliuwt/LeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
