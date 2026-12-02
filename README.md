@@ -475,6 +475,7 @@
 | [0299-bulls-and-cows](https://github.com/vickyliuwt/LeetCode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0305-number-of-islands-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0305-number-of-islands-ii/) | Hard |
 | [0311-sparse-matrix-multiplication](https://github.com/vickyliuwt/LeetCode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/vickyliuwt/LeetCode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vickyliu03/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/vickyliuwt/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0383-ransom-note](https://github.com/vickyliuwt/LeetCode/tree/main/0383-ransom-note/) | Easy |
@@ -563,6 +564,7 @@
 | [0280-wiggle-sort](https://github.com/vickyliuwt/LeetCode/tree/main/0280-wiggle-sort/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/vickyliuwt/LeetCode/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0296-best-meeting-point](https://github.com/vickyliuwt/LeetCode/tree/main/0296-best-meeting-point/) | Hard |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/vickyliuwt/LeetCode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vickyliu03/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/vickyliuwt/LeetCode/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/vickyliuwt/LeetCode/tree/main/0452-minimum-number-of-arrows-to-burst-balloons/) | Medium |
@@ -690,6 +692,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/vickyliuwt/LeetCode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
 | [0310-minimum-height-trees](https://github.com/vickyliuwt/LeetCode/tree/main/0310-minimum-height-trees/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/vickyliuwt/LeetCode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0364-nested-list-weight-sum-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0399-evaluate-division](https://github.com/vickyliuwt/LeetCode/tree/main/0399-evaluate-division/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/vickyliuwt/LeetCode/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
@@ -743,6 +746,7 @@
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0301-remove-invalid-parentheses](https://github.com/vickyliuwt/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0310-minimum-height-trees](https://github.com/vickyliuwt/LeetCode/tree/main/0310-minimum-height-trees/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/vickyliuwt/LeetCode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0322-coin-change](https://github.com/vickyliuwt/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0364-nested-list-weight-sum-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0364-nested-list-weight-sum-ii/) | Medium |
 | [0399-evaluate-division](https://github.com/vickyliuwt/LeetCode/tree/main/0399-evaluate-division/) | Medium |
@@ -1219,6 +1223,7 @@
 | [0285-inorder-successor-in-bst](https://github.com/vickyliuwt/LeetCode/tree/main/0285-inorder-successor-in-bst/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/vickyliuwt/LeetCode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/vickyliuwt/LeetCode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0427-construct-quad-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0427-construct-quad-tree/) | Medium |
 | [0437-path-sum-iii](https://github.com/vickyliuwt/LeetCode/tree/main/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/vickyliuwt/LeetCode/tree/main/0450-delete-node-in-a-bst/) | Medium |
@@ -1275,6 +1280,7 @@
 | [0285-inorder-successor-in-bst](https://github.com/vickyliuwt/LeetCode/tree/main/0285-inorder-successor-in-bst/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0298-binary-tree-longest-consecutive-sequence](https://github.com/vickyliuwt/LeetCode/tree/main/0298-binary-tree-longest-consecutive-sequence/) | Medium |
+| [0314-binary-tree-vertical-order-traversal](https://github.com/vickyliuwt/LeetCode/tree/main/0314-binary-tree-vertical-order-traversal/) | Medium |
 | [0437-path-sum-iii](https://github.com/vickyliuwt/LeetCode/tree/main/0437-path-sum-iii/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/vickyliuwt/LeetCode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vickyliuwt/LeetCode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
