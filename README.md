@@ -127,6 +127,7 @@
 | [0311-sparse-matrix-multiplication](https://github.com/vickyliuwt/LeetCode/tree/main/0311-sparse-matrix-multiplication/) | Medium |
 | [0312-burst-balloons](https://github.com/vickyliuwt/LeetCode/tree/main/0312-burst-balloons/) | Hard |
 | [0313-super-ugly-number](https://github.com/vickyliuwt/LeetCode/tree/main/0313-super-ugly-number/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0321-create-maximum-number](https://github.com/vickyliuwt/LeetCode/tree/main/0321-create-maximum-number/) | Hard |
 | [0322-coin-change](https://github.com/vickyliuwt/LeetCode/tree/main/0322-coin-change/) | Medium |
 | [0334-increasing-triplet-subsequence](https://github.com/vickyliuwt/LeetCode/tree/main/0334-increasing-triplet-subsequence/) | Medium |
@@ -531,6 +532,7 @@
 | [0218-the-skyline-problem](https://github.com/vickyliuwt/LeetCode/tree/main/0218-the-skyline-problem/) | Hard |
 | [0240-search-a-2d-matrix-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0307-range-sum-query-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/vickyliu03/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0427-construct-quad-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0427-construct-quad-tree/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
@@ -1114,6 +1116,7 @@
 | [0278-first-bad-version](https://github.com/vickyliuwt/LeetCode/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/vickyliuwt/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/vickyliuwt/LeetCode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0374-guess-number-higher-or-lower](https://github.com/vickyliuwt/LeetCode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/vickyliuwt/LeetCode/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0441-arranging-coins](https://github.com/vickyliuwt/LeetCode/tree/main/0441-arranging-coins/) | Easy |
@@ -1701,6 +1704,7 @@
 | ------- | ------- |
 | [0218-the-skyline-problem](https://github.com/vickyliuwt/LeetCode/tree/main/0218-the-skyline-problem/) | Hard |
 | [0220-contains-duplicate-iii](https://github.com/vickyliuwt/LeetCode/tree/main/0220-contains-duplicate-iii/) | Hard |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0850-rectangle-area-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0850-rectangle-area-ii/) | Hard |
 | [0895-maximum-frequency-stack](https://github.com/vickyliuwt/LeetCode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vickyliuwt/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
@@ -1749,6 +1753,7 @@
 | [0218-the-skyline-problem](https://github.com/vickyliuwt/LeetCode/tree/main/0218-the-skyline-problem/) | Hard |
 | [0307-range-sum-query-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0308-range-sum-query-2d-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0308-range-sum-query-2d-mutable/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vickyliuwt/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vickyliuwt/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -1758,6 +1763,7 @@
 | [0218-the-skyline-problem](https://github.com/vickyliuwt/LeetCode/tree/main/0218-the-skyline-problem/) | Hard |
 | [0307-range-sum-query-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0308-range-sum-query-2d-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0308-range-sum-query-2d-mutable/) | Medium |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0850-rectangle-area-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0850-rectangle-area-ii/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vickyliuwt/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
@@ -1874,4 +1880,12 @@
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0308-range-sum-query-2d-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0308-range-sum-query-2d-mutable/) | Medium |
+## Merge Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
 <!---LeetCode Topics End-->
