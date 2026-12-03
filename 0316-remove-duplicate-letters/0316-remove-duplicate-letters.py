@@ -1,17 +1,22 @@
-from collections import Counter
-
 class Solution:
     def removeDuplicateLetters(self, s: str) -> str:
+        # Map each character to its last occurring index
+        last_occurrence = {char: idx for idx, char in enumerate(s)}
+        stack = []
+        seen = set()
 
-        # find pos - the index of the leftmost letter in our solution
-        # we create a counter and end the iteration once the suffix doesn't have each unique character
-        # pos will be the index of the smallest character we encounter before the iteration ends
-        c = Counter(s)
-        pos = 0
-        for i in range(len(s)):
-            if s[i] < s[pos]: pos = i
-            c[s[i]] -=1
-            if c[s[i]] == 0: break
-        # our answer is the leftmost letter plus the recursive call on the remainder of the string
-        # note we have to get rid of further occurrences of s[pos] to ensure that there are no duplicates
-        return s[pos] + self.removeDuplicateLetters(s[pos:].replace(s[pos], "")) if s else ''
+        for idx, char in enumerate(s):
+            # Skip if character is already in the result stack
+            if char in seen:
+                continue
+
+            # Remove characters that are greater than the current char
+            # AND appear again later in the string
+            while stack and char < stack[-1] and idx < last_occurrence[stack[-1]]:
+                removed_char = stack.pop()
+                seen.remove(removed_char)
+
+            stack.append(char)
+            seen.add(char)
+
+        return "".join(stack)
