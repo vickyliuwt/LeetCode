@@ -195,6 +195,7 @@
 | [1594-maximum-non-negative-product-in-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1594-maximum-non-negative-product-in-a-matrix/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vickyliuwt/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
+| [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/vickyliuwt/LeetCode/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vickyliuwt/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/vickyliuwt/LeetCode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
@@ -596,6 +597,7 @@
 | [1268-search-suggestions-system](https://github.com/vickyliuwt/LeetCode/tree/main/1268-search-suggestions-system/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/vickyliuwt/LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
+| [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/vickyliuwt/LeetCode/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
 | [1657-determine-if-two-strings-are-close](https://github.com/vickyliuwt/LeetCode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1679-max-number-of-k-sum-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
 | [1710-maximum-units-on-a-truck](https://github.com/vickyliuwt/LeetCode/tree/main/1710-maximum-units-on-a-truck/) | Easy |
