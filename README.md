@@ -1628,6 +1628,7 @@
 | [1661-average-time-of-process-per-machine](https://github.com/vickyliuwt/LeetCode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1683-invalid-tweets](https://github.com/vickyliuwt/LeetCode/tree/main/1683-invalid-tweets/) | Easy |
 | [1693-daily-leads-and-partners](https://github.com/vickyliuwt/LeetCode/tree/main/1693-daily-leads-and-partners/) | Easy |
+| [1699-number-of-calls-between-two-persons](https://github.com/vickyliuwt/LeetCode/tree/main/1699-number-of-calls-between-two-persons/) | Medium |
 | [1757-recyclable-and-low-fat-products](https://github.com/vickyliuwt/LeetCode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
