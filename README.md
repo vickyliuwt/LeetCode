@@ -1622,6 +1622,7 @@
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/vickyliuwt/LeetCode/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1607-sellers-with-no-sales](https://github.com/vickyliuwt/LeetCode/tree/main/1607-sellers-with-no-sales/) | Easy |
 | [1635-hopper-company-queries-i](https://github.com/vickyliuwt/LeetCode/tree/main/1635-hopper-company-queries-i/) | Hard |
+| [1661-average-time-of-process-per-machine](https://github.com/vickyliuwt/LeetCode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/vickyliuwt/LeetCode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
