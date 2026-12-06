@@ -216,6 +216,7 @@
 | [1851-minimum-interval-to-include-each-query](https://github.com/vickyliuwt/LeetCode/tree/main/1851-minimum-interval-to-include-each-query/) | Hard |
 | [1854-maximum-population-year](https://github.com/vickyliuwt/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/vickyliuwt/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/vickyliuwt/LeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1929-concatenation-of-array](https://github.com/vickyliuwt/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/vickyliuwt/LeetCode/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
@@ -539,6 +540,7 @@
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vickyliuwt/LeetCode/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/vickyliuwt/LeetCode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vickyliuwt/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
@@ -669,6 +671,7 @@
 | [1834-single-threaded-cpu](https://github.com/vickyliuwt/LeetCode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1851-minimum-interval-to-include-each-query](https://github.com/vickyliuwt/LeetCode/tree/main/1851-minimum-interval-to-include-each-query/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/vickyliuwt/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
+| [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
@@ -1232,6 +1235,7 @@
 | [0933-number-of-recent-calls](https://github.com/vickyliuwt/LeetCode/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/vickyliuwt/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/vickyliuwt/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -1808,6 +1812,7 @@
 | [0850-rectangle-area-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0850-rectangle-area-ii/) | Hard |
 | [0895-maximum-frequency-stack](https://github.com/vickyliuwt/LeetCode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/vickyliuwt/LeetCode/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
+| [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Interactive
