@@ -207,6 +207,7 @@
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/vickyliuwt/LeetCode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1755-closest-subsequence-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1762-buildings-with-an-ocean-view](https://github.com/vickyliuwt/LeetCode/tree/main/1762-buildings-with-an-ocean-view/) | Medium |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/1807-evaluate-the-bracket-pairs-of-a-string/) | Medium |
 | [1834-single-threaded-cpu](https://github.com/vickyliuwt/LeetCode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1882-process-tasks-using-servers](https://github.com/vickyliuwt/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
@@ -388,6 +389,7 @@
 | [1696-jump-game-vi](https://github.com/vickyliuwt/LeetCode/tree/main/1696-jump-game-vi/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1755-closest-subsequence-sum/) | Hard |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
@@ -1114,6 +1116,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyliuwt/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1634-add-two-polynomials-represented-as-linked-lists](https://github.com/vickyliuwt/LeetCode/tree/main/1634-add-two-polynomials-represented-as-linked-lists/) | Medium |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [1927-sum-game](https://github.com/vickyliuwt/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/vickyliuwt/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
@@ -1534,6 +1537,7 @@
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/vickyliuwt/LeetCode/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
 | [1755-closest-subsequence-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1755-closest-subsequence-sum/) | Hard |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vickyliuwt/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
 | [2935-maximum-strong-pair-xor-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2935-maximum-strong-pair-xor-ii/) | Hard |
@@ -1720,6 +1724,7 @@
 | [0294-flip-game-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0294-flip-game-ii/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/vickyliuwt/LeetCode/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [1096-brace-expansion-ii](https://github.com/vickyliuwt/LeetCode/tree/main/1096-brace-expansion-ii/) | Hard |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1896,6 +1901,7 @@
 | [0204-count-primes](https://github.com/vickyliuwt/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0258-add-digits](https://github.com/vickyliuwt/LeetCode/tree/main/0258-add-digits/) | Easy |
 | [1201-ugly-number-iii](https://github.com/vickyliuwt/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vickyliuwt/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Least Common Multiple
 | Problem Name | Difficulty |
@@ -1989,4 +1995,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1755-closest-subsequence-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1755-closest-subsequence-sum/) | Hard |
+| [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 <!---LeetCode Topics End-->
