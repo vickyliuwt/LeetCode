@@ -1,31 +1,40 @@
 class MovieRentingSystem:
 
     def __init__(self, n: int, entries: List[List[int]]):
-        self.t_price = dict()
-        self.t_valid = defaultdict(sortedcontainers.SortedList)
-        self.t_rent = sortedcontainers.SortedList()
+        self.available = {}  # (shop, movie) -> price
+        self.movie_shops = {}  # movie -> list of (price, shop)
+        self.rented = set()  # (shop, movie) that are currently rented
 
         for shop, movie, price in entries:
-            self.t_price[(shop, movie)] = price
-            self.t_valid[movie].add((price, shop))
+            self.available[(shop, movie)] = price
+            if movie not in self.movie_shops:
+                self.movie_shops[movie] = []
+            self.movie_shops[movie].append((price, shop))
+
+        # Sort shops by price for each movie initially
+        for movie in self.movie_shops:
+            self.movie_shops[movie].sort()
 
     def search(self, movie: int) -> List[int]:
-        t_valid_ = self.t_valid
-
-        if movie not in t_valid_:
-            return []
-
-        return [shop for (price, shop) in t_valid_[movie][:5]]
+        result = []
+        for price, shop in self.movie_shops.get(movie, []):
+            if (shop, movie) not in self.rented:
+                result.append(shop)
+            if len(result) == 5:
+                break
+        return result
 
     def rent(self, shop: int, movie: int) -> None:
-        price = self.t_price[(shop, movie)]
-        self.t_valid[movie].discard((price, shop))
-        self.t_rent.add((price, shop, movie))
+        self.rented.add((shop, movie))
 
     def drop(self, shop: int, movie: int) -> None:
-        price = self.t_price[(shop, movie)]
-        self.t_valid[movie].add((price, shop))
-        self.t_rent.discard((price, shop, movie))
+        self.rented.discard((shop, movie))
 
     def report(self) -> List[List[int]]:
-        return [(shop, movie) for price, shop, movie in self.t_rent[:5]]
+        rented_list = []
+        for shop, movie in self.rented:
+            price = self.available[(shop, movie)]
+            rented_list.append((price, shop, movie))
+
+        rented_list.sort()
+        return [[shop, movie] for price, shop, movie in rented_list[:5]]
