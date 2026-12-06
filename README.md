@@ -1674,6 +1674,7 @@
 | [1757-recyclable-and-low-fat-products](https://github.com/vickyliuwt/LeetCode/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [1789-primary-department-for-each-employee](https://github.com/vickyliuwt/LeetCode/tree/main/1789-primary-department-for-each-employee/) | Easy |
 | [1890-the-latest-login-in-2020](https://github.com/vickyliuwt/LeetCode/tree/main/1890-the-latest-login-in-2020/) | Easy |
+| [1907-count-salary-categories](https://github.com/vickyliuwt/LeetCode/tree/main/1907-count-salary-categories/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
