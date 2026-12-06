@@ -214,6 +214,7 @@
 | [1834-single-threaded-cpu](https://github.com/vickyliuwt/LeetCode/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1848-minimum-distance-to-the-target-element](https://github.com/vickyliuwt/LeetCode/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1851-minimum-interval-to-include-each-query](https://github.com/vickyliuwt/LeetCode/tree/main/1851-minimum-interval-to-include-each-query/) | Hard |
+| [1854-maximum-population-year](https://github.com/vickyliuwt/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/vickyliuwt/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/vickyliuwt/LeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1929-concatenation-of-array](https://github.com/vickyliuwt/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
@@ -693,6 +694,7 @@
 | [1267-count-servers-that-communicate](https://github.com/vickyliuwt/LeetCode/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1657-determine-if-two-strings-are-close](https://github.com/vickyliuwt/LeetCode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vickyliuwt/LeetCode/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
+| [1854-maximum-population-year](https://github.com/vickyliuwt/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
 ## Quickselect
@@ -1581,6 +1583,7 @@
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vickyliuwt/LeetCode/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/vickyliuwt/LeetCode/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1854-maximum-population-year](https://github.com/vickyliuwt/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
 ## Bracket Sequences
