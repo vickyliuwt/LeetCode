@@ -212,6 +212,7 @@
 | [1813-sentence-similarity-iii](https://github.com/vickyliuwt/LeetCode/tree/main/1813-sentence-similarity-iii/) | Medium |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/vickyliuwt/LeetCode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1834-single-threaded-cpu](https://github.com/vickyliuwt/LeetCode/tree/main/1834-single-threaded-cpu/) | Medium |
+| [1848-minimum-distance-to-the-target-element](https://github.com/vickyliuwt/LeetCode/tree/main/1848-minimum-distance-to-the-target-element/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/vickyliuwt/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/vickyliuwt/LeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1929-concatenation-of-array](https://github.com/vickyliuwt/LeetCode/tree/main/1929-concatenation-of-array/) | Easy |
