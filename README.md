@@ -224,6 +224,7 @@
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
 | [2043-simple-bank-system](https://github.com/vickyliuwt/LeetCode/tree/main/2043-simple-bank-system/) | Medium |
 | [2055-plates-between-candles](https://github.com/vickyliuwt/LeetCode/tree/main/2055-plates-between-candles/) | Medium |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/vickyliuwt/LeetCode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vickyliuwt/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/vickyliuwt/LeetCode/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
@@ -1456,6 +1457,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/vickyliuwt/LeetCode/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [1927-sum-game](https://github.com/vickyliuwt/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/vickyliuwt/LeetCode/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
+| [2078-two-furthest-houses-with-different-colors](https://github.com/vickyliuwt/LeetCode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
