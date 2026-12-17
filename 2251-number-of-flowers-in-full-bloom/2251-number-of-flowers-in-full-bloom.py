@@ -1,19 +1,24 @@
-class Solution:
-    def fullBloomFlowers(self, flowers: List[List[int]], people: List[int]) -> List[int]:
-        flowers.sort()
-        sorted_people = sorted(people)
-        dic = {}
-        heap = []
-        
-        i = 0
-        for person in sorted_people:
-            while i < len(flowers) and flowers[i][0] <= person:
-                heapq.heappush(heap, flowers[i][1])
-                i += 1
-            
-            while heap and heap[0] < person:
-                heapq.heappop(heap)
-            
-            dic[person] = len(heap)
+from sortedcontainers import SortedDict
 
-        return [dic[x] for x in people]
+class Solution:
+    def fullBloomFlowers(self, flowers: list[list[int]], people: list[int]) -> list[int]:
+        
+        answer = []
+        starts = []
+        ends = []
+
+        for start, end in flowers:
+            starts.append(start)
+            ends.append(end + 1)
+        
+        starts.sort()
+        ends.sort()
+        
+        # [1,3, 3, 3, 5]
+        # [4, 4, 4, 4, 6]
+        for person in people:
+            startFlowers = bisect_right(starts, person)
+            endFlowers = bisect_right(ends, person)
+            answer.append(startFlowers - endFlowers)
+
+        return answer
