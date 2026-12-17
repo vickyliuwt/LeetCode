@@ -254,6 +254,7 @@
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/vickyliuwt/LeetCode/tree/main/2332-the-latest-time-to-catch-a-bus/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
+| [2340-minimum-adjacent-swaps-to-make-a-valid-array](https://github.com/vickyliuwt/LeetCode/tree/main/2340-minimum-adjacent-swaps-to-make-a-valid-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
@@ -1563,6 +1564,7 @@
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2323-find-minimum-time-to-finish-all-jobs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2323-find-minimum-time-to-finish-all-jobs-ii/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2340-minimum-adjacent-swaps-to-make-a-valid-array](https://github.com/vickyliuwt/LeetCode/tree/main/2340-minimum-adjacent-swaps-to-make-a-valid-array/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vickyliuwt/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
