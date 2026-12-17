@@ -419,6 +419,7 @@
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vickyliuwt/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
@@ -1077,6 +1078,7 @@
 | [2062-count-vowel-substrings-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
+| [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
@@ -1665,6 +1667,7 @@
 | [1732-find-the-highest-altitude](https://github.com/vickyliuwt/LeetCode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1854-maximum-population-year](https://github.com/vickyliuwt/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
 | [2055-plates-between-candles](https://github.com/vickyliuwt/LeetCode/tree/main/2055-plates-between-candles/) | Medium |
+| [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2256-minimum-average-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
