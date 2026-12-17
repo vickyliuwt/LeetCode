@@ -253,6 +253,7 @@
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/vickyliuwt/LeetCode/tree/main/2332-the-latest-time-to-catch-a-bus/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
@@ -493,6 +494,7 @@
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vickyliuwt/LeetCode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
+| [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vickyliuwt/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vickyliuwt/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -510,6 +512,7 @@
 | [0901-online-stock-span](https://github.com/vickyliuwt/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [1762-buildings-with-an-ocean-view](https://github.com/vickyliuwt/LeetCode/tree/main/1762-buildings-with-an-ocean-view/) | Medium |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
+| [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vickyliuwt/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -914,6 +917,7 @@
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/vickyliuwt/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
+| [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
