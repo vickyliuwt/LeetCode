@@ -839,6 +839,7 @@
 | [2277-closest-node-to-path-in-tree](https://github.com/vickyliuwt/LeetCode/tree/main/2277-closest-node-to-path-in-tree/) | Hard |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
+| [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vickyliuwt/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3367-maximize-sum-of-weights-after-edge-removals](https://github.com/vickyliuwt/LeetCode/tree/main/3367-maximize-sum-of-weights-after-edge-removals/) | Hard |
@@ -899,6 +900,7 @@
 | [2277-closest-node-to-path-in-tree](https://github.com/vickyliuwt/LeetCode/tree/main/2277-closest-node-to-path-in-tree/) | Hard |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
+| [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -990,6 +992,7 @@
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
+| [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -1003,6 +1006,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/vickyliuwt/LeetCode/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
+| [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -2053,10 +2057,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/vickyliuwt/LeetCode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
+| [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Tarjan's SCC Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1059-all-paths-from-source-lead-to-destination](https://github.com/vickyliuwt/LeetCode/tree/main/1059-all-paths-from-source-lead-to-destination/) | Medium |
+| [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
