@@ -1,20 +1,11 @@
 class Solution:
-    def equalPairs(self, grid: List[List[int]]) -> int:
-        count = 0
-        n = len(grid)
+    def equalPairs(self, grid: list[list[int]]) -> int:
+        cou = {}
+        for lis in grid:
+            key = tuple(lis)
+            cou[key] = cou.get(key,0)+1
         
-        # Check each row r against each column c.
-        for r in range(n):
-            for c in range(n):
-                match = True
-                
-                # Iterate over row r and column c.
-                for i in range(n):
-                    if grid[r][i] != grid[i][c]:
-                        match = False
-                        break
-                        
-                # If row r equals column c, increment count by 1.
-                count += int(match)
-                    
-        return count
+        res = 0
+        for col in zip(*grid):
+            res += cou.get(col,0)
+        return res
