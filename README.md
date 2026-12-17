@@ -348,6 +348,7 @@
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2330-valid-palindrome-iv](https://github.com/vickyliuwt/LeetCode/tree/main/2330-valid-palindrome-iv/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/vickyliuwt/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -1118,6 +1119,7 @@
 | [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
+| [2330-valid-palindrome-iv](https://github.com/vickyliuwt/LeetCode/tree/main/2330-valid-palindrome-iv/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
