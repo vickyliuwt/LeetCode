@@ -1,24 +1,26 @@
-from sortedcontainers import SortedDict
-
 class Solution:
     def fullBloomFlowers(self, flowers: list[list[int]], people: list[int]) -> list[int]:
-        
-        answer = []
-        starts = []
-        ends = []
-
-        for start, end in flowers:
-            starts.append(start)
-            ends.append(end + 1)
-        
-        starts.sort()
-        ends.sort()
-        
-        # [1,3, 3, 3, 5]
-        # [4, 4, 4, 4, 6]
-        for person in people:
-            startFlowers = bisect_right(starts, person)
-            endFlowers = bisect_right(ends, person)
-            answer.append(startFlowers - endFlowers)
-
-        return answer
+        startTime = []
+        endTime = []
+        n = len(flowers)
+        for start,end in flowers:
+            startTime.append(start)
+            endTime.append(end)
+        startTime.sort()
+        endTime.sort()
+        flower = 0
+        i = 0
+        j = 0
+        ans = []
+        dic = {}
+        for p in sorted(people):
+            if p in dic:
+                continue
+            while i < n and startTime[i] <= p:
+                i+=1
+                flower+=1
+            while j < n and endTime[j] < p:
+                j+=1
+                flower-=1
+            dic[p] = flower
+        return [dic[p] for p in people]
