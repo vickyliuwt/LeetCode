@@ -235,6 +235,7 @@
 | [2196-create-binary-tree-from-descriptions](https://github.com/vickyliuwt/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vickyliuwt/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
+| [2241-design-an-atm-machine](https://github.com/vickyliuwt/LeetCode/tree/main/2241-design-an-atm-machine/) | Medium |
 | [2256-minimum-average-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -1299,6 +1300,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/vickyliuwt/LeetCode/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
 | [2043-simple-bank-system](https://github.com/vickyliuwt/LeetCode/tree/main/2043-simple-bank-system/) | Medium |
+| [2241-design-an-atm-machine](https://github.com/vickyliuwt/LeetCode/tree/main/2241-design-an-atm-machine/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
@@ -1508,6 +1510,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
+| [2241-design-an-atm-machine](https://github.com/vickyliuwt/LeetCode/tree/main/2241-design-an-atm-machine/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
