@@ -249,6 +249,7 @@
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/vickyliuwt/LeetCode/tree/main/2303-calculate-amount-paid-in-taxes/) | Easy |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
+| [2323-find-minimum-time-to-finish-all-jobs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2323-find-minimum-time-to-finish-all-jobs-ii/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
@@ -687,6 +688,7 @@
 | [2251-number-of-flowers-in-full-bloom](https://github.com/vickyliuwt/LeetCode/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
+| [2323-find-minimum-time-to-finish-all-jobs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2323-find-minimum-time-to-finish-all-jobs-ii/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -1542,6 +1544,7 @@
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
 | [2241-design-an-atm-machine](https://github.com/vickyliuwt/LeetCode/tree/main/2241-design-an-atm-machine/) | Medium |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
+| [2323-find-minimum-time-to-finish-all-jobs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2323-find-minimum-time-to-finish-all-jobs-ii/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
