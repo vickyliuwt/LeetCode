@@ -1,3 +1,5 @@
+import numpy as np
+
 class Solution:
     def maxTrailingZeros(self, grid: list[list[int]]) -> int:
         grid = np.array(grid)
