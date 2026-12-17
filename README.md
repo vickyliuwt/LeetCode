@@ -248,6 +248,7 @@
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2303-calculate-amount-paid-in-taxes](https://github.com/vickyliuwt/LeetCode/tree/main/2303-calculate-amount-paid-in-taxes/) | Easy |
+| [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
@@ -824,6 +825,7 @@
 | [2097-valid-arrangement-of-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/vickyliuwt/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2277-closest-node-to-path-in-tree](https://github.com/vickyliuwt/LeetCode/tree/main/2277-closest-node-to-path-in-tree/) | Hard |
+| [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vickyliuwt/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3367-maximize-sum-of-weights-after-edge-removals](https://github.com/vickyliuwt/LeetCode/tree/main/3367-maximize-sum-of-weights-after-edge-removals/) | Hard |
@@ -901,6 +903,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyliuwt/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/vickyliuwt/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -969,6 +972,7 @@
 | [2076-process-restricted-friend-requests](https://github.com/vickyliuwt/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
+| [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -1104,6 +1108,7 @@
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
