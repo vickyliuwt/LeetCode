@@ -1,21 +1,22 @@
 class Solution:
-    def minimumReplacement(self, nums: List[int]) -> int:
-        answer = 0
-        n = len(nums)
+    def minimumReplacement(self, nums: list[int]) -> int:
+        count = 0
+        curr = nums[-1]
+        for i in range(len(nums) - 1, -1, -1):
+            v = nums[i]
 
-        # Start from the second last element, as the last one is always sorted.
-        for i in range(n - 2, -1, -1):
-            # No need to break if they are already in order.
-            if nums[i] <= nums[i + 1]:
+            if v <= curr:
+                curr = v
                 continue
             
-            # Count how many elements are made from breaking nums[i].
-            num_elements = (nums[i] + nums[i + 1] - 1) // nums[i + 1]
+            if v % curr == 0:
+                count += v // curr - 1
+                v = curr
+            else:
+                d = v // curr + 1
+                v = v // d
+                count += d - 1
             
-            # It requires numElements - 1 replacement operations.
-            answer += num_elements - 1
-
-            # Maximize nums[i] after replacement.
-            nums[i] = nums[i] // num_elements
-
-        return answer
+            curr = v
+        print(count)
+        return count
