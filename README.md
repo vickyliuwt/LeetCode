@@ -257,6 +257,7 @@
 | [2340-minimum-adjacent-swaps-to-make-a-valid-array](https://github.com/vickyliuwt/LeetCode/tree/main/2340-minimum-adjacent-swaps-to-make-a-valid-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/vickyliuwt/LeetCode/tree/main/2366-minimum-replacements-to-sort-the-array/) | Hard |
+| [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -701,6 +702,7 @@
 | [2323-find-minimum-time-to-finish-all-jobs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2323-find-minimum-time-to-finish-all-jobs-ii/) | Medium |
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/vickyliuwt/LeetCode/tree/main/2332-the-latest-time-to-catch-a-bus/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/vickyliuwt/LeetCode/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -922,6 +924,7 @@
 | [2076-process-restricted-friend-requests](https://github.com/vickyliuwt/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
+| [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -967,6 +970,7 @@
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
+| [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
@@ -994,6 +998,7 @@
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+| [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -1008,6 +1013,7 @@
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
+| [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
