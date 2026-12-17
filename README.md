@@ -241,6 +241,7 @@
 | [2256-minimum-average-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2277-closest-node-to-path-in-tree](https://github.com/vickyliuwt/LeetCode/tree/main/2277-closest-node-to-path-in-tree/) | Hard |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -678,6 +679,7 @@
 | [2164-sort-even-and-odd-indices-independently](https://github.com/vickyliuwt/LeetCode/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/vickyliuwt/LeetCode/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
@@ -1524,6 +1526,7 @@
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
 | [2241-design-an-atm-machine](https://github.com/vickyliuwt/LeetCode/tree/main/2241-design-an-atm-machine/) | Medium |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
