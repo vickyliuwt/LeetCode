@@ -236,6 +236,7 @@
 | [2215-find-the-difference-of-two-arrays](https://github.com/vickyliuwt/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
 | [2241-design-an-atm-machine](https://github.com/vickyliuwt/LeetCode/tree/main/2241-design-an-atm-machine/) | Medium |
+| [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/vickyliuwt/LeetCode/tree/main/2245-maximum-trailing-zeros-in-a-cornered-path/) | Medium |
 | [2256-minimum-average-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -924,6 +925,7 @@
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/vickyliuwt/LeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/vickyliuwt/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vickyliuwt/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/vickyliuwt/LeetCode/tree/main/2245-maximum-trailing-zeros-in-a-cornered-path/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
@@ -1677,6 +1679,7 @@
 | [2055-plates-between-candles](https://github.com/vickyliuwt/LeetCode/tree/main/2055-plates-between-candles/) | Medium |
 | [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2234-maximum-total-beauty-of-the-gardens](https://github.com/vickyliuwt/LeetCode/tree/main/2234-maximum-total-beauty-of-the-gardens/) | Hard |
+| [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/vickyliuwt/LeetCode/tree/main/2245-maximum-trailing-zeros-in-a-cornered-path/) | Medium |
 | [2256-minimum-average-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
