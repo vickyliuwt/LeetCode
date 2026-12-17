@@ -1,23 +1,24 @@
 class Solution:
-    def minScore(self, grid: List[List[int]]) -> List[List[int]]:
-        row, col = len(grid), len(grid[0])
+    def minScore(self, grid: list[list[int]]) -> list[list[int]]:
+        # I can assign min of the grid to 1 safely.
+        # then, look at the next level other than min, if it doesn't touch 1, we can assign 1 as well.
+        # otherwise, we have to asign 2.
+        # To generalized. sort all grid from small to large.
+        # if it is smaller than all its surrounding assign 1, otherwise, assign min of the neigbour +1
 
-        nums = []
-        # Create rows and cols to store the minimum values for every row and column.
-        rows = [1 for i in range(row)]
-        cols = [1 for i in range(col)]
+        n = len(grid)
+        m = len(grid[0])
+        pq= []
+        for i in range(n):
+            for j in range(m):
+                pq.append((i,j))
+        pq = sorted(pq, key= lambda x: grid[x[0]][x[1]])
 
-        # Create a matrix nums that stores the values of the matrix and their indices.
-        for i in range(row):
-            for j in range(col):
-                nums.append((grid[i][j], i, j))
-
-        nums.sort()
-        for tup in nums:
-            _, i, j = tup
-            # Find the maximum value of rows[i] and cols[j] till now and assign it to val.
-            val = max(rows[i], cols[j])
-            grid[i][j] = val
-            # Update the new maximum value in rows[i] and cols[j].
-            rows[i], cols[j] = val + 1, val + 1
+        curRowMax = [0]*n
+        curColMax = [0]*m
+        for i, j in pq:
+            value = max(curRowMax[i],curColMax[j])+1
+            curRowMax[i] = value
+            curColMax[j] = value
+            grid[i][j] = value
         return grid
