@@ -256,6 +256,7 @@
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [2340-minimum-adjacent-swaps-to-make-a-valid-array](https://github.com/vickyliuwt/LeetCode/tree/main/2340-minimum-adjacent-swaps-to-make-a-valid-array/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/vickyliuwt/LeetCode/tree/main/2366-minimum-replacements-to-sort-the-array/) | Hard |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -1239,6 +1240,7 @@
 | [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [1927-sum-game](https://github.com/vickyliuwt/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/vickyliuwt/LeetCode/tree/main/2366-minimum-replacements-to-sort-the-array/) | Hard |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [3360-stone-removal-game](https://github.com/vickyliuwt/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vickyliuwt/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -1569,6 +1571,7 @@
 | [2323-find-minimum-time-to-finish-all-jobs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2323-find-minimum-time-to-finish-all-jobs-ii/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2340-minimum-adjacent-swaps-to-make-a-valid-array](https://github.com/vickyliuwt/LeetCode/tree/main/2340-minimum-adjacent-swaps-to-make-a-valid-array/) | Medium |
+| [2366-minimum-replacements-to-sort-the-array](https://github.com/vickyliuwt/LeetCode/tree/main/2366-minimum-replacements-to-sort-the-array/) | Hard |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/vickyliuwt/LeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
