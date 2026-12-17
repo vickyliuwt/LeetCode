@@ -1,19 +1,16 @@
 class Solution:
-    def totalStrength(self, strength):
-        mod = 10**9 + 7
-        total = 0
-        prefix_of_prefix = [0, 0]
-        for value in strength:
-            total += value
-            prefix_of_prefix.append((prefix_of_prefix[-1] + total) % mod)
-        result = 0
-        stack = [-1]
-        for r, value in enumerate(strength + [0]):
-            while stack[-1] >= 0 and strength[stack[-1]] >= value:
-                i = stack.pop()
-                l = stack[-1]
-                right_sum = prefix_of_prefix[r + 1] - prefix_of_prefix[i + 1]
-                left_sum = prefix_of_prefix[i + 1] - prefix_of_prefix[l + 1]
-                result += strength[i] * ((i - l) * right_sum - (r - i) * left_sum)
-            stack.append(r)
-        return result % mod
+    def totalStrength(self, strength: list[int]) -> int:
+        prefix = list(accumulate(strength, initial = 0))
+        prefix2 = list(accumulate(prefix, initial = 0))
+        stack = []
+        res = 0
+        # find leftmost minimum => next smaller, strictly increasing stack, top >= current
+        for i, x in enumerate(strength + [-1]):
+            while stack and strength[stack[-1]] >= x:
+                j = stack.pop()
+                left = stack[-1] if stack else -1
+                end_sum = prefix2[i + 1] - prefix2[j + 1]
+                start_sum = prefix2[j + 1] - prefix2[left + 1]
+                res += strength[j] * ((j - left) * end_sum - (i - j) * start_sum)
+            stack.append(i)
+        return res % (10**9 + 7)
