@@ -332,6 +332,7 @@
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vickyliuwt/LeetCode/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vickyliuwt/LeetCode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vickyliuwt/LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -1073,6 +1074,7 @@
 | [2055-plates-between-candles](https://github.com/vickyliuwt/LeetCode/tree/main/2055-plates-between-candles/) | Medium |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
@@ -1494,6 +1496,7 @@
 | [1968-array-with-elements-not-equal-to-average-of-neighbors](https://github.com/vickyliuwt/LeetCode/tree/main/1968-array-with-elements-not-equal-to-average-of-neighbors/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vickyliuwt/LeetCode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -1927,6 +1930,7 @@
 | [0307-range-sum-query-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0308-range-sum-query-2d-mutable](https://github.com/vickyliuwt/LeetCode/tree/main/0308-range-sum-query-2d-mutable/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/vickyliuwt/LeetCode/tree/main/0315-count-of-smaller-numbers-after-self/) | Hard |
+| [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vickyliuwt/LeetCode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vickyliuwt/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
