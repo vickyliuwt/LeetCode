@@ -1,22 +1,23 @@
-from sortedcontainers import SortedSet
-
 class SmallestInfiniteSet:
     def __init__(self):
-        self.added_integers = SortedSet()
-        self.current_integer = 1
+        self.x = 1
+        self.heap = []
+        heapq.heapify(self.heap)
+
     def popSmallest(self) -> int:
-        # If there are numbers in the sorted-set, 
-        # top element is lowest among all the available numbers.
-        if len(self.added_integers):
-            answer = self.added_integers[0]
-            self.added_integers.discard(answer)
-        # Otherwise, the smallest number of large positive set 
-        # denoted by 'current_integer' is the answer.
+        if self.heap:
+            return heapq.heappop(self.heap)
         else:
-            answer = self.current_integer
-            self.current_integer += 1
-        return answer
+            self.x += 1
+            return self.x - 1
+
     def addBack(self, num: int) -> None:
-        if self.current_integer <= num or num in self.added_integers:
-            return
-        self.added_integers.add(num)
+        if num < self.x and num not in self.heap:
+            heapq.heappush(self.heap, num)
+        
+
+
+# Your SmallestInfiniteSet object will be instantiated and called as such:
+# obj = SmallestInfiniteSet()
+# param_1 = obj.popSmallest()
+# obj.addBack(num)
