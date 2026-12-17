@@ -243,6 +243,7 @@
 | [2277-closest-node-to-path-in-tree](https://github.com/vickyliuwt/LeetCode/tree/main/2277-closest-node-to-path-in-tree/) | Hard |
 | [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/vickyliuwt/LeetCode/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/vickyliuwt/LeetCode/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -718,6 +719,7 @@
 | [1851-minimum-interval-to-include-each-query](https://github.com/vickyliuwt/LeetCode/tree/main/1851-minimum-interval-to-include-each-query/) | Hard |
 | [1882-process-tasks-using-servers](https://github.com/vickyliuwt/LeetCode/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1912-design-movie-rental-system](https://github.com/vickyliuwt/LeetCode/tree/main/1912-design-movie-rental-system/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
@@ -879,6 +881,7 @@
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/vickyliuwt/LeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/vickyliuwt/LeetCode/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2277-closest-node-to-path-in-tree](https://github.com/vickyliuwt/LeetCode/tree/main/2277-closest-node-to-path-in-tree/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -939,6 +942,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vickyliuwt/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2245-maximum-trailing-zeros-in-a-cornered-path](https://github.com/vickyliuwt/LeetCode/tree/main/2245-maximum-trailing-zeros-in-a-cornered-path/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -963,6 +967,7 @@
 | [1632-rank-transform-of-a-matrix](https://github.com/vickyliuwt/LeetCode/tree/main/1632-rank-transform-of-a-matrix/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/vickyliuwt/LeetCode/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -1822,6 +1827,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/vickyliuwt/LeetCode/tree/main/0399-evaluate-division/) | Medium |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Bellman–Ford Algorithm
 | Problem Name | Difficulty |
@@ -2136,4 +2142,12 @@
 | ------- | ------- |
 | [1755-closest-subsequence-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1755-closest-subsequence-sum/) | Hard |
 | [1799-maximize-score-after-n-operations](https://github.com/vickyliuwt/LeetCode/tree/main/1799-maximize-score-after-n-operations/) | Hard |
+## 0-1 BFS
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
+## Dijkstra's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
 <!---LeetCode Topics End-->
