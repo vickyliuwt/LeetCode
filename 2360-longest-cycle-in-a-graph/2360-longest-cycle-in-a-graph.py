@@ -1,23 +1,23 @@
 class Solution:
-    def longestCycle(self, edges: List[int]) -> int:
+    def longestCycle(self, edges):
         n = len(edges)
-        self.max_length = float('-inf')
-        seen = [False] * n
-        visiting = {}
-        stack = []
-            
-        def dfs(node):
-            if not seen[node]:
-                if node in visiting:
-                    self.max_length = max(self.max_length, len(stack) - visiting[node])
-                elif edges[node] != -1: 
-                    visiting[node] = len(stack) 
-                    stack.append(node)
-                    dfs(edges[node])
-                    stack.pop()
-                    visiting.pop(node)
-                seen[node] = True
-    
-        for i in range(n):            
-            dfs(i)
-        return self.max_length if self.max_length > 0 else -1    
+        half = (n + 1) // 2
+        clock = -2
+        best = -1
+        for node in range(n):
+            nxt = edges[node]
+            if nxt < 0:
+                continue
+            start = clock
+            while nxt >= 0:
+                edges[node] = clock
+                clock -= 1
+                node = nxt
+                nxt = edges[node]
+            if nxt <= start:
+                length = nxt - clock
+                if length > best:
+                    best = length
+                    if best >= half:
+                        return best
+        return best
