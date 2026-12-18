@@ -1,12 +1,21 @@
 class Solution:
     def minLength(self, s: str) -> int:
-        # Continue processing while "AB" or "CD" substrings exist
-        while "AB" in s or "CD" in s:
-            if "AB" in s:
-                # Remove all occurrences of "AB"
-                s = s.replace("AB", "")
-            elif "CD" in s:
-                # Remove all occurrences of "CD"
-                s = s.replace("CD", "")
+        my_stack = []
 
-        return len(s)
+        for i in s:
+            if i == "B" and len(my_stack) > 0:
+                top = my_stack[-1]
+                if top == "A":
+                    my_stack.pop()
+                else:
+                    my_stack.append(i)
+            elif i == "D" and len(my_stack) > 0:
+                top = my_stack[-1]
+                if top == "C":
+                    my_stack.pop()
+                else:
+                    my_stack.append(i)
+            else:
+                my_stack.append(i)
+
+        return len(my_stack)
