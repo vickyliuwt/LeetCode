@@ -1,34 +1,38 @@
 class EventEmitter {
-    constructor() {
-        this.events = new Map();
+  constructor() {
+    this.events = new Map();
+  }
+
+  subscribe(event, cb) {
+    if (!this.events.has(event)) {
+      this.events.set(event, []);
     }
 
-    subscribe(eventName, callback) {
-        if (!this.events.has(eventName)) {
-            this.events.set(eventName, []);
+    const listeners = this.events.get(event);
+    listeners.push(cb);
+
+    return {
+      unsubscribe: () => {
+        const index = listeners.indexOf(cb);
+        if (index !== -1) {
+          listeners.splice(index, 1);
         }
+      }
+    };
+  }
 
-        const callbacks = this.events.get(eventName);
-        callbacks.push(callback);
-
-        return {
-            unsubscribe: () => {
-                const index = callbacks.indexOf(callback);
-
-                if (index !== -1) {
-                    callbacks.splice(index, 1);
-                }
-            }
-        };
+  emit(event, args = []) {
+    if (!this.events.has(event)) {
+      return [];
     }
 
-    emit(eventName, args = []) {
-        if (!this.events.has(eventName)) {
-            return [];
-        }
+    const listeners = this.events.get(event);
+    const results = [];
 
-        return this.events.get(eventName).map(callback => {
-            return callback(...args);
-        });
+    for (const listener of listeners) {
+      results.push(listener(...args));
     }
+
+    return results;
+  }
 }
