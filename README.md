@@ -277,6 +277,7 @@
 | [3411-maximum-subarray-with-equal-products](https://github.com/vickyliuwt/LeetCode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vickyliuwt/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vickyliuwt/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vickyliuwt/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3524-find-x-value-of-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3524-find-x-value-of-array-i/) | Medium |
@@ -446,6 +447,7 @@
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/vickyliuwt/LeetCode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3367-maximize-sum-of-weights-after-edge-removals](https://github.com/vickyliuwt/LeetCode/tree/main/3367-maximize-sum-of-weights-after-edge-removals/) | Hard |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vickyliuwt/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vickyliuwt/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -1750,6 +1752,7 @@
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
 | [3364-minimum-positive-sum-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vickyliuwt/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -2195,4 +2198,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vickyliuwt/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 <!---LeetCode Topics End-->
