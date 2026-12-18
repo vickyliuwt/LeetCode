@@ -1,21 +1,18 @@
 class Solution:
     def minLength(self, s: str) -> int:
-        my_stack = []
+        st = []
 
-        for i in s:
-            if i == "B" and len(my_stack) > 0:
-                top = my_stack[-1]
-                if top == "A":
-                    my_stack.pop()
+        for x in s:
+            if x == "B":
+                if st and st[-1] == "A":
+                    st.pop()
                 else:
-                    my_stack.append(i)
-            elif i == "D" and len(my_stack) > 0:
-                top = my_stack[-1]
-                if top == "C":
-                    my_stack.pop()
+                    st.append(x)
+            elif x == "D":
+                if st and st[-1] == "C":
+                    st.pop()
                 else:
-                    my_stack.append(i)
+                    st.append(x)
             else:
-                my_stack.append(i)
-
-        return len(my_stack)
+                st.append(x)
+        return len(st)
