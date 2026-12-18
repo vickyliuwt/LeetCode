@@ -1242,6 +1242,7 @@
 | [1201-ugly-number-iii](https://github.com/vickyliuwt/LeetCode/tree/main/1201-ugly-number-iii/) | Medium |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/vickyliuwt/LeetCode/tree/main/1217-minimum-cost-to-move-chips-to-the-same-position/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/vickyliuwt/LeetCode/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1401-circle-and-rectangle-overlapping](https://github.com/vickyliuwt/LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vickyliuwt/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/vickyliuwt/LeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1634-add-two-polynomials-represented-as-linked-lists](https://github.com/vickyliuwt/LeetCode/tree/main/1634-add-two-polynomials-represented-as-linked-lists/) | Medium |
@@ -1921,6 +1922,7 @@
 | [0149-max-points-on-a-line](https://github.com/vickyliuwt/LeetCode/tree/main/0149-max-points-on-a-line/) | Hard |
 | [0223-rectangle-area](https://github.com/vickyliuwt/LeetCode/tree/main/0223-rectangle-area/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/vickyliuwt/LeetCode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [1401-circle-and-rectangle-overlapping](https://github.com/vickyliuwt/LeetCode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
