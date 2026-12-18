@@ -1828,6 +1828,7 @@
 | [0603-consecutive-available-seats](https://github.com/vickyliuwt/LeetCode/tree/main/0603-consecutive-available-seats/) | Easy |
 | [0620-not-boring-movies](https://github.com/vickyliuwt/LeetCode/tree/main/0620-not-boring-movies/) | Easy |
 | [1068-product-sales-analysis-i](https://github.com/vickyliuwt/LeetCode/tree/main/1068-product-sales-analysis-i/) | Easy |
+| [1241-number-of-comments-per-post](https://github.com/vickyliuwt/LeetCode/tree/main/1241-number-of-comments-per-post/) | Easy |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/vickyliuwt/LeetCode/tree/main/1581-customer-who-visited-but-did-not-make-any-transactions/) | Easy |
 | [1607-sellers-with-no-sales](https://github.com/vickyliuwt/LeetCode/tree/main/1607-sellers-with-no-sales/) | Easy |
 | [1635-hopper-company-queries-i](https://github.com/vickyliuwt/LeetCode/tree/main/1635-hopper-company-queries-i/) | Hard |
