@@ -503,6 +503,7 @@
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/vickyliuwt/LeetCode/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vickyliuwt/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vickyliuwt/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
@@ -1152,6 +1153,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/vickyliuwt/LeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [2590-design-a-todo-list](https://github.com/vickyliuwt/LeetCode/tree/main/2590-design-a-todo-list/) | Medium |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/vickyliuwt/LeetCode/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/vickyliuwt/LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
@@ -1295,6 +1297,7 @@
 | [2352-equal-row-and-column-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2352-equal-row-and-column-pairs/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/vickyliuwt/LeetCode/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3360-stone-removal-game](https://github.com/vickyliuwt/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
