@@ -1,22 +1,20 @@
 class Solution:
     def maxSum(self, nums: List[int], k: int) -> int:
         MOD = 10**9 + 7
-        cnt = [0] * 30
-
-        # Count the number of 1 bits at each position
-        for num in nums:
-            for i in range(30):
-                if num & (1 << i):
-                    cnt[i] += 1
-
-        res = 0
-        for _ in range(k):
-            cur = 0
-            # Construct the current number from the most significant bit to the least significant bit
-            for j in range(29, -1, -1):
-                if cnt[j] > 0:
-                    cur |= 1 << j
-                    cnt[j] -= 1
-            res = (res + cur * cur) % MOD
-
-        return res
+        cnt = [0] * 31
+        for b in range(31):
+            m = 1 << b
+            cnt[b] = sum(1 for v in nums if v & m)
+        ans = 0
+        prev = 0
+        for c in sorted(set(c for c in cnt if c > 0)):
+            if prev >= k:
+                break
+            x = 0
+            for b in range(31):
+                if cnt[b] >= c:
+                    x |= 1 << b
+            nxt = min(c, k)
+            ans += (nxt - prev) * x * x
+            prev = nxt
+        return ans % MOD
