@@ -1,9 +1,24 @@
 class Solution:
     def maximumSubarraySum(self, nums: List[int], k: int) -> int:
-        max_sum, prefix_sum, val_to_min_prefix_sum = -inf, 0, defaultdict(lambda: inf)
-        for i, num in enumerate(nums):
-            if val_to_min_prefix_sum[num] > prefix_sum:
-                val_to_min_prefix_sum[num] = prefix_sum
-            prefix_sum += num
-            max_sum = max(max_sum, prefix_sum - val_to_min_prefix_sum[num + k], prefix_sum - val_to_min_prefix_sum[num - k])
-        return max_sum if max_sum > -inf else 0 
+        # so im gonna store the prefixSums at certain numbers
+        # so i do not need two hashtables
+        # also because i dont yet add 
+        pre = defaultdict(int)
+        maxi = float('-inf')
+        total = 0
+
+        for n in nums:
+
+            if n-k in pre:
+                maxi = max(maxi, (total + n) - pre[n-k])
+            
+            if n+k in pre:
+                maxi = max(maxi, (total+n) - pre[n+k])
+            
+            if n not in pre or pre[n] > total:
+                pre[n] = total
+
+            total += n
+
+
+        return maxi if maxi != float('-inf') else 0
