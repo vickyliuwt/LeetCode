@@ -273,6 +273,7 @@
 | [2920-maximum-points-after-collecting-coins-from-all-nodes](https://github.com/vickyliuwt/LeetCode/tree/main/2920-maximum-points-after-collecting-coins-from-all-nodes/) | Hard |
 | [2935-maximum-strong-pair-xor-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2935-maximum-strong-pair-xor-ii/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
+| [3026-maximum-good-subarray-sum](https://github.com/vickyliuwt/LeetCode/tree/main/3026-maximum-good-subarray-sum/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/vickyliuwt/LeetCode/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -618,6 +619,7 @@
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2935-maximum-strong-pair-xor-ii](https://github.com/vickyliuwt/LeetCode/tree/main/2935-maximum-strong-pair-xor-ii/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
+| [3026-maximum-good-subarray-sum](https://github.com/vickyliuwt/LeetCode/tree/main/3026-maximum-good-subarray-sum/) | Medium |
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/vickyliuwt/LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vickyliuwt/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
@@ -1773,6 +1775,7 @@
 | [2256-minimum-average-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2256-minimum-average-difference/) | Medium |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
 | [2680-maximum-or](https://github.com/vickyliuwt/LeetCode/tree/main/2680-maximum-or/) | Medium |
+| [3026-maximum-good-subarray-sum](https://github.com/vickyliuwt/LeetCode/tree/main/3026-maximum-good-subarray-sum/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vickyliuwt/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
