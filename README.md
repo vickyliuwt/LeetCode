@@ -230,6 +230,7 @@
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vickyliuwt/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vickyliuwt/LeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/vickyliuwt/LeetCode/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/vickyliuwt/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vickyliuwt/LeetCode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/vickyliuwt/LeetCode/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
 | [2187-minimum-time-to-complete-trips](https://github.com/vickyliuwt/LeetCode/tree/main/2187-minimum-time-to-complete-trips/) | Medium |
@@ -501,6 +502,7 @@
 | [1762-buildings-with-an-ocean-view](https://github.com/vickyliuwt/LeetCode/tree/main/1762-buildings-with-an-ocean-view/) | Medium |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/vickyliuwt/LeetCode/tree/main/1910-remove-all-occurrences-of-a-substring/) | Medium |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/vickyliuwt/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vickyliuwt/LeetCode/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
@@ -521,6 +523,7 @@
 | [0769-max-chunks-to-make-sorted](https://github.com/vickyliuwt/LeetCode/tree/main/0769-max-chunks-to-make-sorted/) | Medium |
 | [0901-online-stock-span](https://github.com/vickyliuwt/LeetCode/tree/main/0901-online-stock-span/) | Medium |
 | [1762-buildings-with-an-ocean-view](https://github.com/vickyliuwt/LeetCode/tree/main/1762-buildings-with-an-ocean-view/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/vickyliuwt/LeetCode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/vickyliuwt/LeetCode/tree/main/2281-sum-of-total-strength-of-wizards/) | Hard |
 | [2334-subarray-with-elements-greater-than-varying-threshold](https://github.com/vickyliuwt/LeetCode/tree/main/2334-subarray-with-elements-greater-than-varying-threshold/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vickyliuwt/LeetCode/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
