@@ -448,6 +448,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vickyliuwt/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/vickyliuwt/LeetCode/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
@@ -609,6 +610,7 @@
 | [2196-create-binary-tree-from-descriptions](https://github.com/vickyliuwt/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vickyliuwt/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2251-number-of-flowers-in-full-bloom](https://github.com/vickyliuwt/LeetCode/tree/main/2251-number-of-flowers-in-full-bloom/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
@@ -1160,6 +1162,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/vickyliuwt/LeetCode/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2193-minimum-number-of-moves-to-make-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/2193-minimum-number-of-moves-to-make-palindrome/) | Hard |
 | [2222-number-of-ways-to-select-buildings](https://github.com/vickyliuwt/LeetCode/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2307-check-for-contradictions-in-equations](https://github.com/vickyliuwt/LeetCode/tree/main/2307-check-for-contradictions-in-equations/) | Hard |
 | [2330-valid-palindrome-iv](https://github.com/vickyliuwt/LeetCode/tree/main/2330-valid-palindrome-iv/) | Medium |
