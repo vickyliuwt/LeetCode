@@ -308,6 +308,7 @@
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 | [4023-elevator-requests-ii](https://github.com/vickyliuwt/LeetCode/tree/main/4023-elevator-requests-ii/) | Hard |
+| [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/vickyliuwt/LeetCode/tree/main/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -642,6 +643,7 @@
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/vickyliuwt/LeetCode/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3923-minimum-generations-to-target-point](https://github.com/vickyliuwt/LeetCode/tree/main/3923-minimum-generations-to-target-point/) | Medium |
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
+| [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/vickyliuwt/LeetCode/tree/main/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1814,6 +1816,7 @@
 | [3364-minimum-positive-sum-subarray](https://github.com/vickyliuwt/LeetCode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vickyliuwt/LeetCode/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/vickyliuwt/LeetCode/tree/main/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
