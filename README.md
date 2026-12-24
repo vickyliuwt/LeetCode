@@ -306,6 +306,7 @@
 | [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3995-minimum-cost-to-convert-string-iii/) | Hard |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -467,6 +468,7 @@
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vickyliuwt/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3995-minimum-cost-to-convert-string-iii/) | Hard |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1003,6 +1005,7 @@
 | [3078-match-alphanumerical-pattern-in-matrix-i](https://github.com/vickyliuwt/LeetCode/tree/main/3078-match-alphanumerical-pattern-in-matrix-i/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/vickyliuwt/LeetCode/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1374,6 +1377,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
 | [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
+| [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
