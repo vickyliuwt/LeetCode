@@ -307,6 +307,7 @@
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3995-minimum-cost-to-convert-string-iii/) | Hard |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
+| [4023-elevator-requests-ii](https://github.com/vickyliuwt/LeetCode/tree/main/4023-elevator-requests-ii/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -469,6 +470,7 @@
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3995-minimum-cost-to-convert-string-iii/) | Hard |
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
+| [4023-elevator-requests-ii](https://github.com/vickyliuwt/LeetCode/tree/main/4023-elevator-requests-ii/) | Hard |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -742,6 +744,7 @@
 | [3886-sum-of-sortable-integers](https://github.com/vickyliuwt/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
 | [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [4023-elevator-requests-ii](https://github.com/vickyliuwt/LeetCode/tree/main/4023-elevator-requests-ii/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
