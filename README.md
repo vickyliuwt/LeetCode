@@ -309,6 +309,7 @@
 | [4016-maximum-area-of-two-non-overlapping-square-submatrices](https://github.com/vickyliuwt/LeetCode/tree/main/4016-maximum-area-of-two-non-overlapping-square-submatrices/) | Medium |
 | [4023-elevator-requests-ii](https://github.com/vickyliuwt/LeetCode/tree/main/4023-elevator-requests-ii/) | Hard |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/vickyliuwt/LeetCode/tree/main/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
+| [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -644,6 +645,7 @@
 | [3923-minimum-generations-to-target-point](https://github.com/vickyliuwt/LeetCode/tree/main/3923-minimum-generations-to-target-point/) | Medium |
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/vickyliuwt/LeetCode/tree/main/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i/) | Medium |
+| [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -801,6 +803,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
+| [4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/4066-maximum-equal-adjacent-pairs-after-at-most-one-replacement/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
