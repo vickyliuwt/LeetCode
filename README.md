@@ -1254,6 +1254,7 @@
 | [0294-flip-game-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0294-flip-game-ii/) | Medium |
 | [0296-best-meeting-point](https://github.com/vickyliuwt/LeetCode/tree/main/0296-best-meeting-point/) | Hard |
 | [0313-super-ugly-number](https://github.com/vickyliuwt/LeetCode/tree/main/0313-super-ugly-number/) | Medium |
+| [0319-bulb-switcher](https://github.com/vickyliuwt/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/vickyliuwt/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0441-arranging-coins](https://github.com/vickyliuwt/LeetCode/tree/main/0441-arranging-coins/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vickyliuwt/LeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -2174,6 +2175,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/vickyliuwt/LeetCode/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/vickyliuwt/LeetCode/tree/main/0319-bulb-switcher/) | Medium |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
