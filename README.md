@@ -305,6 +305,7 @@
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3995-minimum-cost-to-convert-string-iii/) | Hard |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -368,6 +369,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/vickyliuwt/LeetCode/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/vickyliuwt/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1189,6 +1191,7 @@
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 | [3995-minimum-cost-to-convert-string-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3995-minimum-cost-to-convert-string-iii/) | Hard |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1635,6 +1638,7 @@
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/vickyliuwt/LeetCode/tree/main/3998-transform-binary-string-using-subsequence-sort/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
