@@ -462,6 +462,7 @@
 | [3693-climbing-stairs-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vickyliuwt/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1183,6 +1184,7 @@
 | [3884-first-matching-character-from-both-ends](https://github.com/vickyliuwt/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/vickyliuwt/LeetCode/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -1629,6 +1631,7 @@
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vickyliuwt/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
+| [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
