@@ -303,6 +303,7 @@
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vickyliuwt/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1290,6 +1291,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/vickyliuwt/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/vickyliuwt/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1363,6 +1365,7 @@
 | [2332-the-latest-time-to-catch-a-bus](https://github.com/vickyliuwt/LeetCode/tree/main/2332-the-latest-time-to-catch-a-bus/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/vickyliuwt/LeetCode/tree/main/3413-maximum-coins-from-k-consecutive-bags/) | Medium |
+| [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1625,6 +1628,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/vickyliuwt/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/vickyliuwt/LeetCode/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/vickyliuwt/LeetCode/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
