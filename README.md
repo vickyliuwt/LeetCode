@@ -859,6 +859,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/vickyliuwt/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0841-keys-and-rooms](https://github.com/vickyliuwt/LeetCode/tree/main/0841-keys-and-rooms/) | Medium |
 | [0851-loud-and-rich](https://github.com/vickyliuwt/LeetCode/tree/main/0851-loud-and-rich/) | Medium |
@@ -922,6 +923,7 @@
 | [0530-minimum-absolute-difference-in-bst](https://github.com/vickyliuwt/LeetCode/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0547-number-of-provinces](https://github.com/vickyliuwt/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/vickyliuwt/LeetCode/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0752-open-the-lock](https://github.com/vickyliuwt/LeetCode/tree/main/0752-open-the-lock/) | Medium |
 | [0841-keys-and-rooms](https://github.com/vickyliuwt/LeetCode/tree/main/0841-keys-and-rooms/) | Medium |
@@ -1285,6 +1287,7 @@
 | [0504-base-7](https://github.com/vickyliuwt/LeetCode/tree/main/0504-base-7/) | Easy |
 | [0564-find-the-closest-palindrome](https://github.com/vickyliuwt/LeetCode/tree/main/0564-find-the-closest-palindrome/) | Hard |
 | [0633-sum-of-square-numbers](https://github.com/vickyliuwt/LeetCode/tree/main/0633-sum-of-square-numbers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/vickyliuwt/LeetCode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0972-equal-rational-numbers](https://github.com/vickyliuwt/LeetCode/tree/main/0972-equal-rational-numbers/) | Hard |
 | [0973-k-closest-points-to-origin](https://github.com/vickyliuwt/LeetCode/tree/main/0973-k-closest-points-to-origin/) | Medium |
@@ -1767,6 +1770,7 @@
 | [0287-find-the-duplicate-number](https://github.com/vickyliuwt/LeetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0320-generalized-abbreviation](https://github.com/vickyliuwt/LeetCode/tree/main/0320-generalized-abbreviation/) | Medium |
 | [0338-counting-bits](https://github.com/vickyliuwt/LeetCode/tree/main/0338-counting-bits/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/vickyliuwt/LeetCode/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0779-k-th-symbol-in-grammar](https://github.com/vickyliuwt/LeetCode/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/vickyliuwt/LeetCode/tree/main/1318-minimum-flips-to-make-a-or-b-equal-to-c/) | Medium |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/1525-number-of-good-ways-to-split-a-string/) | Medium |
