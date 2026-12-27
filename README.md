@@ -1207,6 +1207,7 @@
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vickyliuwt/LeetCode/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/vickyliuwt/LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/vickyliuwt/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3980-minimum-operations-to-transform-binary-string](https://github.com/vickyliuwt/LeetCode/tree/main/3980-minimum-operations-to-transform-binary-string/) | Medium |
@@ -1322,6 +1323,7 @@
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vickyliuwt/LeetCode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/vickyliuwt/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/vickyliuwt/LeetCode/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/vickyliuwt/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3971-maximum-total-value](https://github.com/vickyliuwt/LeetCode/tree/main/3971-maximum-total-value/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
@@ -1354,6 +1356,7 @@
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vickyliuwt/LeetCode/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/vickyliuwt/LeetCode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/vickyliuwt/LeetCode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3923-minimum-generations-to-target-point](https://github.com/vickyliuwt/LeetCode/tree/main/3923-minimum-generations-to-target-point/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
