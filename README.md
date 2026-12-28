@@ -263,6 +263,7 @@
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/vickyliuwt/LeetCode/tree/main/2366-minimum-replacements-to-sort-the-array/) | Hard |
 | [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
+| [2473-minimum-cost-to-buy-apples](https://github.com/vickyliuwt/LeetCode/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/vickyliuwt/LeetCode/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2590-design-a-todo-list](https://github.com/vickyliuwt/LeetCode/tree/main/2590-design-a-todo-list/) | Medium |
@@ -780,6 +781,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/vickyliuwt/LeetCode/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2336-smallest-number-in-infinite-set](https://github.com/vickyliuwt/LeetCode/tree/main/2336-smallest-number-in-infinite-set/) | Medium |
 | [2462-total-cost-to-hire-k-workers](https://github.com/vickyliuwt/LeetCode/tree/main/2462-total-cost-to-hire-k-workers/) | Medium |
+| [2473-minimum-cost-to-buy-apples](https://github.com/vickyliuwt/LeetCode/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2542-maximum-subsequence-score](https://github.com/vickyliuwt/LeetCode/tree/main/2542-maximum-subsequence-score/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/vickyliuwt/LeetCode/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/vickyliuwt/LeetCode/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -1049,6 +1051,7 @@
 | [2328-number-of-increasing-paths-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2328-number-of-increasing-paths-in-a-grid/) | Hard |
 | [2360-longest-cycle-in-a-graph](https://github.com/vickyliuwt/LeetCode/tree/main/2360-longest-cycle-in-a-graph/) | Hard |
 | [2371-minimize-maximum-value-in-a-grid](https://github.com/vickyliuwt/LeetCode/tree/main/2371-minimize-maximum-value-in-a-grid/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/vickyliuwt/LeetCode/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/vickyliuwt/LeetCode/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Topological Sort
@@ -1960,6 +1963,7 @@
 | ------- | ------- |
 | [0399-evaluate-division](https://github.com/vickyliuwt/LeetCode/tree/main/0399-evaluate-division/) | Medium |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/vickyliuwt/LeetCode/tree/main/2290-minimum-obstacle-removal-to-reach-corner/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/vickyliuwt/LeetCode/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Bellman–Ford Algorithm
 | Problem Name | Difficulty |
