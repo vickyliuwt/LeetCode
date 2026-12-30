@@ -227,6 +227,7 @@
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/vickyliuwt/LeetCode/tree/main/2009-minimum-number-of-operations-to-make-array-continuous/) | Hard |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
 | [2043-simple-bank-system](https://github.com/vickyliuwt/LeetCode/tree/main/2043-simple-bank-system/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2055-plates-between-candles](https://github.com/vickyliuwt/LeetCode/tree/main/2055-plates-between-candles/) | Medium |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/vickyliuwt/LeetCode/tree/main/2078-two-furthest-houses-with-different-colors/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vickyliuwt/LeetCode/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
@@ -625,6 +626,7 @@
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/vickyliuwt/LeetCode/tree/main/2009-minimum-number-of-operations-to-make-array-continuous/) | Hard |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
 | [2043-simple-bank-system](https://github.com/vickyliuwt/LeetCode/tree/main/2043-simple-bank-system/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
 | [2196-create-binary-tree-from-descriptions](https://github.com/vickyliuwt/LeetCode/tree/main/2196-create-binary-tree-from-descriptions/) | Medium |
 | [2215-find-the-difference-of-two-arrays](https://github.com/vickyliuwt/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
@@ -809,6 +811,7 @@
 | [1657-determine-if-two-strings-are-close](https://github.com/vickyliuwt/LeetCode/tree/main/1657-determine-if-two-strings-are-close/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/vickyliuwt/LeetCode/tree/main/1781-sum-of-beauty-of-all-substrings/) | Medium |
 | [1854-maximum-population-year](https://github.com/vickyliuwt/LeetCode/tree/main/1854-maximum-population-year/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vickyliuwt/LeetCode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3913-sort-vowels-by-frequency](https://github.com/vickyliuwt/LeetCode/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [3943-number-of-pairs-after-increment](https://github.com/vickyliuwt/LeetCode/tree/main/3943-number-of-pairs-after-increment/) | Hard |
@@ -1190,6 +1193,7 @@
 | [1927-sum-game](https://github.com/vickyliuwt/LeetCode/tree/main/1927-sum-game/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vickyliuwt/LeetCode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2019-the-score-of-students-solving-math-expression](https://github.com/vickyliuwt/LeetCode/tree/main/2019-the-score-of-students-solving-math-expression/) | Hard |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vickyliuwt/LeetCode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2055-plates-between-candles](https://github.com/vickyliuwt/LeetCode/tree/main/2055-plates-between-candles/) | Medium |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/vickyliuwt/LeetCode/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/vickyliuwt/LeetCode/tree/main/2062-count-vowel-substrings-of-a-string/) | Easy |
